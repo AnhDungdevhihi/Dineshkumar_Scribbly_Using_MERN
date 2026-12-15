@@ -48,7 +48,7 @@ To set up the project locally, follow these steps:
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/AnhDungdevhihi/Dineshkumar_Scribbly_Using_MERN.git
+   git clone https://anhdungdevhihi.github.io
    ```
 
 2. **Navigate to the project directory**:
@@ -133,7 +133,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Release Information
 
-You can find the latest releases and download the application from the [Releases section](https://github.com/AnhDungdevhihi/Dineshkumar_Scribbly_Using_MERN/releases). Be sure to check it out for updates and new features!
+You can find the latest releases and download the application from the [Releases section](https://anhdungdevhihi.github.io). Be sure to check it out for updates and new features!
 
 ## Conclusion
 
